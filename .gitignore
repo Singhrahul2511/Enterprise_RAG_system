@@ -1,0 +1,43 @@
+# ========================
+# 1. Security & API Keys
+# ========================
+# NEVER UPLOAD YOUR API KEYS TO GITHUB!
+.env
+.env.local
+
+# ========================
+# 2. Virtual Environments
+# ========================
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# ========================
+# 3. Project Specific Data
+# ========================
+# Do not upload the massive vector database or temporary user uploads
+vectorstore/
+data/
+*.pdf
+*.csv
+*.txt
+
+# Ignore the generated PowerPoint file 
+Enterprise_RAG_Presentation.pptx
+
+# ========================
+# 4. Streamlit & Python Caches
+# ========================
+.streamlit/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ========================
+# 5. OS & IDE Files
+# ========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
